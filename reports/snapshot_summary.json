@@ -1,46 +1,55 @@
 {
-  "snapshot_date": "2026-12-02",
+  "snapshot_date": "2026-12-03",
   "universe_companies": 1000,
   "universe_by_segment": {
     "agency": 553,
     "b2b_saas": 447
   },
   "companies_observed": 1000,
-  "homepage_ok": 905,
+  "homepage_ok": 906,
   "homepage_status_counts": {
-    "200": 904,
-    "0": 46,
-    "-1": 22,
+    "200": 905,
+    "0": 45,
+    "-1": 21,
     "403": 21,
     "429": 4,
+    "404": 1,
     "202": 1,
     "522": 1,
-    "520": 1
+    "521": 1
   },
-  "ats_boards_by_method": {},
-  "ats_boards_by_provider": {},
-  "open_roles_total": 0,
-  "companies_with_open_roles_total": 0,
-  "open_roles_web": 0,
-  "companies_with_open_roles_web": 0,
-  "open_roles_marketing": 0,
-  "companies_with_open_roles_marketing": 0,
-  "open_roles_design": 0,
-  "companies_with_open_roles_design": 0,
-  "companies_hiring_web_link_only": 0,
-  "tech_scans_ok": 904,
-  "tech_detections": 2119,
+  "ats_boards_by_method": {
+    "guess": 66,
+    "link": 93
+  },
+  "ats_boards_by_provider": {
+    "ashby": 118,
+    "greenhouse": 23,
+    "lever": 12,
+    "workable": 6
+  },
+  "open_roles_total": 3504,
+  "companies_with_open_roles_total": 150,
+  "open_roles_web": 43,
+  "companies_with_open_roles_web": 29,
+  "open_roles_marketing": 289,
+  "companies_with_open_roles_marketing": 66,
+  "open_roles_design": 41,
+  "companies_with_open_roles_design": 30,
+  "companies_hiring_web_link_only": 17,
+  "tech_scans_ok": 906,
+  "tech_detections": 2113,
   "companies_with_tech_detected": 775,
   "tech_groups": {
-    "marketing_stack": 410,
+    "marketing_stack": 408,
     "wordpress": 180,
     "modern_builder": 171,
     "legacy_builder": 32
   },
   "top_technologies": {
-    "Google Tag Manager": 400,
+    "Google Tag Manager": 397,
     "Vercel": 229,
-    "Google Analytics": 192,
+    "Google Analytics": 189,
     "WordPress": 180,
     "React": 134,
     "Next.js": 108,
@@ -55,39 +64,40 @@
     "Webflow": 22
   },
   "sitemaps_found": 845,
-  "sitemap_urls_total": 621282,
+  "sitemap_urls_total": 626599,
   "companies_with_page": {
-    "blog": 588,
-    "careers": 325,
-    "case_studies": 434,
-    "pricing": 297
+    "blog": 587,
+    "careers": 326,
+    "case_studies": 432,
+    "pricing": 294
   },
-  "content_hashes": 905,
+  "content_hashes": 906,
   "funding_sources": {
     "techcrunch_venture": {
       "http_status": 200,
       "items": 20
     },
     "crunchbase_news": {
-      "http_status": 200,
-      "items": 10
+      "http_status": 403,
+      "items": 0
     },
     "sec_edgar_form_d": {
       "http_status": 403,
       "items": 0
     }
   },
-  "funding_items_seen": 8.0,
+  "funding_items_seen": 6.0,
   "funding_matches": 0,
-  "github_orgs_found": 137,
+  "github_orgs_found": 135,
   "github_api_status_counts": {
-    "200": 136,
+    "200": 134,
     "404": 1
   },
   "rows_by_collector": {
     "funding": 4,
-    "github": 682,
-    "techstack": 3912,
-    "website": 8569
+    "github": 672,
+    "jobs": 5142,
+    "techstack": 3904,
+    "website": 8575
   }
 }
