@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-06",
+  "snapshot_date": "2026-12-07",
   "universe_companies": 1000,
   "universe_by_segment": {
     "agency": 553,
@@ -10,16 +10,17 @@
   "homepage_status_counts": {
     "200": 905,
     "0": 44,
-    "-1": 23,
+    "-1": 22,
     "403": 21,
     "429": 3,
     "202": 2,
+    "404": 1,
     "521": 1,
     "522": 1
   },
   "ats_boards_by_method": {
-    "link": 93,
-    "guess": 65
+    "guess": 65,
+    "link": 93
   },
   "ats_boards_by_provider": {
     "ashby": 118,
@@ -27,17 +28,17 @@
     "lever": 11,
     "workable": 6
   },
-  "open_roles_total": 3485,
+  "open_roles_total": 3464,
   "companies_with_open_roles_total": 150,
   "open_roles_web": 42,
   "companies_with_open_roles_web": 29,
   "open_roles_marketing": 275,
-  "companies_with_open_roles_marketing": 65,
+  "companies_with_open_roles_marketing": 66,
   "open_roles_design": 41,
   "companies_with_open_roles_design": 30,
   "companies_hiring_web_link_only": 17,
   "tech_scans_ok": 907,
-  "tech_detections": 2100,
+  "tech_detections": 2099,
   "companies_with_tech_detected": 773,
   "tech_groups": {
     "marketing_stack": 403,
@@ -46,29 +47,29 @@
     "legacy_builder": 32
   },
   "top_technologies": {
-    "Google Tag Manager": 393,
+    "Google Tag Manager": 392,
     "Vercel": 229,
-    "Google Analytics": 187,
+    "Google Analytics": 186,
     "WordPress": 180,
-    "React": 136,
+    "React": 137,
     "Next.js": 110,
     "Yoast SEO": 80,
-    "HubSpot": 68,
+    "HubSpot": 69,
     "WP Engine": 50,
-    "Elementor": 42,
+    "Elementor": 40,
     "Netlify": 32,
     "Yoast SEO Premium": 29,
     "Linkedin Insight Tag": 26,
     "WordPress Block Editor": 26,
     "Webflow": 23
   },
-  "sitemaps_found": 847,
-  "sitemap_urls_total": 627733,
+  "sitemaps_found": 845,
+  "sitemap_urls_total": 630800,
   "companies_with_page": {
     "blog": 585,
-    "careers": 328,
+    "careers": 327,
     "case_studies": 431,
-    "pricing": 295
+    "pricing": 296
   },
   "content_hashes": 907,
   "funding_sources": {
@@ -95,8 +96,8 @@
   "rows_by_collector": {
     "funding": 4,
     "github": 672,
-    "jobs": 5118,
-    "techstack": 3889,
+    "jobs": 5097,
+    "techstack": 3888,
     "website": 8585
   }
 }
