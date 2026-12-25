@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-24",
+  "snapshot_date": "2026-12-25",
   "universe_companies": 1000,
   "universe_by_segment": {
     "agency": 553,
@@ -10,13 +10,12 @@
   "homepage_status_counts": {
     "200": 908,
     "0": 42,
-    "-1": 21,
+    "-1": 22,
     "403": 20,
     "429": 3,
     "202": 2,
     "404": 1,
     "402": 1,
-    "525": 1,
     "522": 1
   },
   "ats_boards_by_method": {
@@ -29,33 +28,33 @@
     "lever": 12,
     "workable": 6
   },
-  "open_roles_total": 3675,
+  "open_roles_total": 3672,
   "companies_with_open_roles_total": 151,
   "open_roles_web": 38,
   "companies_with_open_roles_web": 25,
-  "open_roles_marketing": 280,
-  "companies_with_open_roles_marketing": 75,
+  "open_roles_marketing": 281,
+  "companies_with_open_roles_marketing": 76,
   "open_roles_design": 53,
   "companies_with_open_roles_design": 32,
   "companies_hiring_web_link_only": 15,
   "tech_scans_ok": 910,
-  "tech_detections": 2087,
-  "companies_with_tech_detected": 771,
+  "tech_detections": 2083,
+  "companies_with_tech_detected": 770,
   "tech_groups": {
-    "marketing_stack": 407,
-    "modern_builder": 177,
-    "wordpress": 161,
+    "marketing_stack": 406,
+    "modern_builder": 176,
+    "wordpress": 160,
     "legacy_builder": 33
   },
   "top_technologies": {
-    "Google Tag Manager": 397,
+    "Google Tag Manager": 396,
     "Vercel": 230,
-    "Google Analytics": 180,
-    "WordPress": 161,
+    "Google Analytics": 179,
+    "WordPress": 160,
     "React": 138,
     "Next.js": 112,
     "Yoast SEO": 81,
-    "HubSpot": 66,
+    "HubSpot": 67,
     "WP Engine": 50,
     "Elementor": 41,
     "Netlify": 31,
@@ -64,8 +63,8 @@
     "WordPress Block Editor": 26,
     "Stimulus": 21
   },
-  "sitemaps_found": 857,
-  "sitemap_urls_total": 682237,
+  "sitemaps_found": 860,
+  "sitemap_urls_total": 683223,
   "companies_with_page": {
     "blog": 589,
     "careers": 334,
@@ -89,15 +88,15 @@
   },
   "funding_items_seen": 8.0,
   "funding_matches": 0,
-  "github_orgs_found": 135,
+  "github_orgs_found": 136,
   "github_api_status_counts": {
-    "200": 135
+    "200": 136
   },
   "rows_by_collector": {
     "funding": 4,
-    "github": 675,
-    "jobs": 5312,
-    "techstack": 3865,
-    "website": 8615
+    "github": 680,
+    "jobs": 5309,
+    "techstack": 3858,
+    "website": 8616
   }
 }
