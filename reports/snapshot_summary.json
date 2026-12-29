@@ -1,27 +1,26 @@
 {
-  "snapshot_date": "2026-12-28",
+  "snapshot_date": "2026-12-29",
   "universe_companies": 1000,
   "universe_by_segment": {
     "agency": 553,
     "b2b_saas": 447
   },
   "companies_observed": 1000,
-  "homepage_ok": 906,
+  "homepage_ok": 908,
   "homepage_status_counts": {
-    "200": 904,
+    "200": 906,
     "0": 40,
-    "403": 23,
     "-1": 23,
+    "403": 21,
     "429": 4,
     "202": 2,
-    "402": 1,
-    "522": 1,
-    "504": 1,
-    "404": 1
+    "402": 2,
+    "404": 1,
+    "522": 1
   },
   "ats_boards_by_method": {
-    "link": 96,
-    "guess": 62
+    "guess": 62,
+    "link": 96
   },
   "ats_boards_by_provider": {
     "ashby": 117,
@@ -29,34 +28,34 @@
     "lever": 12,
     "workable": 6
   },
-  "open_roles_total": 3611,
+  "open_roles_total": 3607,
   "companies_with_open_roles_total": 150,
   "open_roles_web": 36,
   "companies_with_open_roles_web": 24,
-  "open_roles_marketing": 271,
+  "open_roles_marketing": 272,
   "companies_with_open_roles_marketing": 75,
   "open_roles_design": 53,
   "companies_with_open_roles_design": 32,
   "companies_hiring_web_link_only": 14,
-  "tech_scans_ok": 906,
-  "tech_detections": 2071,
-  "companies_with_tech_detected": 767,
+  "tech_scans_ok": 908,
+  "tech_detections": 2072,
+  "companies_with_tech_detected": 768,
   "tech_groups": {
-    "marketing_stack": 402,
-    "modern_builder": 174,
-    "wordpress": 158,
+    "marketing_stack": 401,
+    "modern_builder": 175,
+    "wordpress": 160,
     "legacy_builder": 33
   },
   "top_technologies": {
     "Google Tag Manager": 392,
-    "Vercel": 229,
-    "Google Analytics": 179,
-    "WordPress": 158,
+    "Vercel": 228,
+    "Google Analytics": 178,
+    "WordPress": 160,
     "React": 137,
     "Next.js": 111,
     "Yoast SEO": 81,
-    "HubSpot": 67,
-    "WP Engine": 49,
+    "HubSpot": 65,
+    "WP Engine": 50,
     "Elementor": 40,
     "Linkedin Insight Tag": 30,
     "Netlify": 30,
@@ -64,15 +63,15 @@
     "WordPress Block Editor": 26,
     "Stimulus": 21
   },
-  "sitemaps_found": 855,
-  "sitemap_urls_total": 682306,
+  "sitemaps_found": 860,
+  "sitemap_urls_total": 683804,
   "companies_with_page": {
-    "blog": 586,
-    "careers": 331,
-    "case_studies": 432,
-    "pricing": 298
+    "blog": 588,
+    "careers": 332,
+    "case_studies": 433,
+    "pricing": 300
   },
-  "content_hashes": 906,
+  "content_hashes": 908,
   "funding_sources": {
     "techcrunch_venture": {
       "http_status": 200,
@@ -87,7 +86,7 @@
       "items": 0
     }
   },
-  "funding_items_seen": 9.0,
+  "funding_items_seen": 10.0,
   "funding_matches": 0,
   "github_orgs_found": 133,
   "github_api_status_counts": {
@@ -96,8 +95,8 @@
   "rows_by_collector": {
     "funding": 4,
     "github": 665,
-    "jobs": 5244,
-    "techstack": 3838,
-    "website": 8582
+    "jobs": 5240,
+    "techstack": 3841,
+    "website": 8606
   }
 }
