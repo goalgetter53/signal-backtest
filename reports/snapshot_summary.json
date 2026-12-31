@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-30",
+  "snapshot_date": "2026-12-31",
   "universe_companies": 1000,
   "universe_by_segment": {
     "agency": 553,
@@ -9,54 +9,54 @@
   "homepage_ok": 909,
   "homepage_status_counts": {
     "200": 907,
-    "0": 40,
+    "0": 39,
     "-1": 23,
     "403": 21,
-    "429": 4,
+    "429": 5,
     "202": 2,
     "404": 1,
     "402": 1,
     "522": 1
   },
   "ats_boards_by_method": {
-    "guess": 59,
-    "link": 97
+    "guess": 63,
+    "link": 96
   },
   "ats_boards_by_provider": {
     "ashby": 118,
-    "greenhouse": 21,
-    "lever": 11,
+    "greenhouse": 23,
+    "lever": 12,
     "workable": 6
   },
-  "open_roles_total": 3433,
-  "companies_with_open_roles_total": 148,
+  "open_roles_total": 3611,
+  "companies_with_open_roles_total": 151,
   "open_roles_web": 36,
   "companies_with_open_roles_web": 24,
-  "open_roles_marketing": 268,
-  "companies_with_open_roles_marketing": 74,
-  "open_roles_design": 52,
-  "companies_with_open_roles_design": 31,
+  "open_roles_marketing": 271,
+  "companies_with_open_roles_marketing": 75,
+  "open_roles_design": 53,
+  "companies_with_open_roles_design": 32,
   "companies_hiring_web_link_only": 14,
-  "tech_scans_ok": 908,
-  "tech_detections": 2076,
-  "companies_with_tech_detected": 769,
+  "tech_scans_ok": 909,
+  "tech_detections": 2074,
+  "companies_with_tech_detected": 768,
   "tech_groups": {
-    "marketing_stack": 403,
-    "modern_builder": 174,
+    "marketing_stack": 402,
+    "modern_builder": 173,
     "wordpress": 159,
     "legacy_builder": 33
   },
   "top_technologies": {
     "Google Tag Manager": 393,
-    "Vercel": 229,
+    "Vercel": 228,
     "Google Analytics": 179,
     "WordPress": 159,
-    "React": 137,
-    "Next.js": 111,
+    "React": 136,
+    "Next.js": 110,
     "Yoast SEO": 81,
-    "HubSpot": 68,
+    "HubSpot": 66,
     "WP Engine": 50,
-    "Elementor": 39,
+    "Elementor": 40,
     "Linkedin Insight Tag": 30,
     "Netlify": 30,
     "Yoast SEO Premium": 28,
@@ -64,12 +64,12 @@
     "Stimulus": 21
   },
   "sitemaps_found": 860,
-  "sitemap_urls_total": 686512,
+  "sitemap_urls_total": 685806,
   "companies_with_page": {
     "blog": 589,
-    "careers": 331,
-    "case_studies": 434,
-    "pricing": 301
+    "careers": 330,
+    "case_studies": 433,
+    "pricing": 299
   },
   "content_hashes": 909,
   "funding_sources": {
@@ -95,8 +95,8 @@
   "rows_by_collector": {
     "funding": 4,
     "github": 670,
-    "jobs": 5058,
-    "techstack": 3845,
-    "website": 8610
+    "jobs": 5248,
+    "techstack": 3841,
+    "website": 8612
   }
 }
